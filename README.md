@@ -18,5 +18,5 @@ A comparison of two fully-connected (dense) neural network architectures, a Wide
 
 Both architectures reached around 49-50% test accuracy, well above the 10% random baseline,
 showing that dense networks can learn useful colour/intensity patterns from CIFAR-10
-even without explicit spatial awareness — though they're outperformed by CNNs, which
+even without explicit spatial awareness - though they're outperformed by CNNs, which
 exploit local spatial structure directly.
